@@ -176,7 +176,7 @@ dependencies = [
 
 [[package]]
 name = "gray-gemini-sub"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "gray-acp",
  "gray-openai-compat",
